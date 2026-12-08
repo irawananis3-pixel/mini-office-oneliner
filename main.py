@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "HR sent a burnout survey due by end of day, and the link was already broken."
+ENTRY = "The burnout survey link was broken, so HR asked us to reply-all about it."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
